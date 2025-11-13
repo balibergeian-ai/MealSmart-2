@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MealSmart - AI Nutrition Analyzer",
+  "description": "A web application that uses AI to analyze the nutritional content of a meal from a photo. Upload an image of your food to get an instant breakdown of estimated calories, protein, carbohydrates, and fats.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
